@@ -1,0 +1,1 @@
+This page should contain ONLY links to rest of pages
